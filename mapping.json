@@ -1,0 +1,452 @@
+[
+  {
+    "number": 1,
+    "filename": "01 mmmm.MP3",
+    "source_image": "mouth-lab-01-continuous-consonants-1-8.png",
+    "image_slot": 1,
+    "label_on_image": "mmmm",
+    "sound_description": "/m/ as in man",
+    "notes": null
+  },
+  {
+    "number": 2,
+    "filename": "02 nnnn.MP3",
+    "source_image": "mouth-lab-01-continuous-consonants-1-8.png",
+    "image_slot": 2,
+    "label_on_image": "nnnn",
+    "sound_description": "/n/ as in no",
+    "notes": null
+  },
+  {
+    "number": 3,
+    "filename": "03 ng.MP3",
+    "source_image": "mouth-lab-01-continuous-consonants-1-8.png",
+    "image_slot": 3,
+    "label_on_image": "ng",
+    "sound_description": "/ŋ/ as in sing",
+    "notes": null
+  },
+  {
+    "number": 4,
+    "filename": "04 ffff.MP3",
+    "source_image": "mouth-lab-01-continuous-consonants-1-8.png",
+    "image_slot": 4,
+    "label_on_image": "ffff",
+    "sound_description": "/f/ as in fish",
+    "notes": null
+  },
+  {
+    "number": 5,
+    "filename": "05 vvvv.MP3",
+    "source_image": "mouth-lab-01-continuous-consonants-1-8.png",
+    "image_slot": 5,
+    "label_on_image": "vvvv",
+    "sound_description": "/v/ as in van",
+    "notes": null
+  },
+  {
+    "number": 6,
+    "filename": "06 thhhh - thin.MP3",
+    "source_image": "mouth-lab-01-continuous-consonants-1-8.png",
+    "image_slot": 6,
+    "label_on_image": "thhhh - thin",
+    "sound_description": "/θ/ as in thin (unvoiced)",
+    "notes": null
+  },
+  {
+    "number": 7,
+    "filename": "07 thhhh - this.MP3",
+    "source_image": "mouth-lab-01-continuous-consonants-1-8.png",
+    "image_slot": 7,
+    "label_on_image": "thhhh - this",
+    "sound_description": "/ð/ as in this (voiced)",
+    "notes": null
+  },
+  {
+    "number": 8,
+    "filename": "08 ssss.MP3",
+    "source_image": "mouth-lab-01-continuous-consonants-1-8.png",
+    "image_slot": 8,
+    "label_on_image": "ssss",
+    "sound_description": "/s/ as in sun",
+    "notes": null
+  },
+  {
+    "number": 9,
+    "filename": "09 zzzz.MP3",
+    "source_image": "mouth-lab-02-continuous-consonants-9-16.png",
+    "image_slot": 9,
+    "label_on_image": "zzzz",
+    "sound_description": "/z/ as in zoo",
+    "notes": null
+  },
+  {
+    "number": 10,
+    "filename": "10 shhhhh.MP3",
+    "source_image": "mouth-lab-02-continuous-consonants-9-16.png",
+    "image_slot": 10,
+    "label_on_image": "shhhhh",
+    "sound_description": "/ʃ/ as in ship",
+    "notes": null
+  },
+  {
+    "number": 11,
+    "filename": "11 zhhhhh.MP3",
+    "source_image": "mouth-lab-02-continuous-consonants-9-16.png",
+    "image_slot": 11,
+    "label_on_image": "zhhhhh",
+    "sound_description": "/ʒ/ as in vision",
+    "notes": null
+  },
+  {
+    "number": 12,
+    "filename": "12 hhhh.MP3",
+    "source_image": "mouth-lab-02-continuous-consonants-9-16.png",
+    "image_slot": 12,
+    "label_on_image": "hhhh",
+    "sound_description": "/h/ as in hat",
+    "notes": null
+  },
+  {
+    "number": 13,
+    "filename": "13 rrrr.MP3",
+    "source_image": "mouth-lab-02-continuous-consonants-9-16.png",
+    "image_slot": 13,
+    "label_on_image": "rrrr",
+    "sound_description": "/r/ as in run",
+    "notes": null
+  },
+  {
+    "number": 14,
+    "filename": "14 wwww.MP3",
+    "source_image": "mouth-lab-02-continuous-consonants-9-16.png",
+    "image_slot": 14,
+    "label_on_image": "wwww",
+    "sound_description": "/w/ as in wet",
+    "notes": null
+  },
+  {
+    "number": 15,
+    "filename": "15 yyyy.MP3",
+    "source_image": "mouth-lab-02-continuous-consonants-9-16.png",
+    "image_slot": 15,
+    "label_on_image": "yyyy",
+    "sound_description": "/j/ as in yes",
+    "notes": null
+  },
+  {
+    "number": 16,
+    "filename": "16 i - short.MP3",
+    "source_image": "mouth-lab-02-continuous-consonants-9-16.png",
+    "image_slot": "EMPTY",
+    "label_on_image": "SLOT_16_EMPTY",
+    "sound_description": "/ɪ/ as in pin",
+    "notes": "Slot 16 was empty in the original image. Filled with short 'i' to complete the set."
+  },
+  {
+    "number": 17,
+    "filename": "17 p.MP3",
+    "source_image": "mouth-lab-03-quick-consonants-17-24.png",
+    "image_slot": 17,
+    "label_on_image": "p",
+    "sound_description": "/p/ as in pen",
+    "notes": null
+  },
+  {
+    "number": 18,
+    "filename": "18 b.MP3",
+    "source_image": "mouth-lab-03-quick-consonants-17-24.png",
+    "image_slot": 18,
+    "label_on_image": "b",
+    "sound_description": "/b/ as in bat",
+    "notes": null
+  },
+  {
+    "number": 19,
+    "filename": "19 t.MP3",
+    "source_image": "mouth-lab-03-quick-consonants-17-24.png",
+    "image_slot": 19,
+    "label_on_image": "t",
+    "sound_description": "/t/ as in top",
+    "notes": null
+  },
+  {
+    "number": 20,
+    "filename": "20 d.MP3",
+    "source_image": "mouth-lab-03-quick-consonants-17-24.png",
+    "image_slot": 20,
+    "label_on_image": "d",
+    "sound_description": "/d/ as in dog",
+    "notes": null
+  },
+  {
+    "number": 21,
+    "filename": "21 k.MP3",
+    "source_image": "mouth-lab-03-quick-consonants-17-24.png",
+    "image_slot": 21,
+    "label_on_image": "k",
+    "sound_description": "/k/ as in kite",
+    "notes": null
+  },
+  {
+    "number": 22,
+    "filename": "22 g.MP3",
+    "source_image": "mouth-lab-03-quick-consonants-17-24.png",
+    "image_slot": 22,
+    "label_on_image": "g",
+    "sound_description": "/g/ as in go",
+    "notes": null
+  },
+  {
+    "number": 23,
+    "filename": "23 ch.MP3",
+    "source_image": "mouth-lab-03-quick-consonants-17-24.png",
+    "image_slot": 23,
+    "label_on_image": "ch",
+    "sound_description": "/tʃ/ as in chin",
+    "notes": null
+  },
+  {
+    "number": 24,
+    "filename": "24 o - short.MP3",
+    "source_image": "mouth-lab-03-quick-consonants-17-24.png",
+    "image_slot": "EMPTY",
+    "label_on_image": "SLOT_24_EMPTY",
+    "sound_description": "/ɒ/ as in pot",
+    "notes": "Slot 24 was empty in the original image. Filled with short 'o' to complete the set."
+  },
+  {
+    "number": 25,
+    "filename": "25 a.MP3",
+    "source_image": "mouth-lab-04-steady-vowels-25-32.png",
+    "image_slot": 25,
+    "label_on_image": "a",
+    "sound_description": "/æ/ as in cat",
+    "notes": null
+  },
+  {
+    "number": 26,
+    "filename": "26 e.MP3",
+    "source_image": "mouth-lab-04-steady-vowels-25-32.png",
+    "image_slot": 26,
+    "label_on_image": "e",
+    "sound_description": "/e/ as in bed",
+    "notes": null
+  },
+  {
+    "number": 27,
+    "filename": "27 u.MP3",
+    "source_image": "mouth-lab-04-steady-vowels-25-32.png",
+    "image_slot": 27,
+    "label_on_image": "u",
+    "sound_description": "/ʌ/ as in cup",
+    "notes": null
+  },
+  {
+    "number": 28,
+    "filename": "28 oo - book.MP3",
+    "source_image": "mouth-lab-04-steady-vowels-25-32.png",
+    "image_slot": 28,
+    "label_on_image": "oo - book",
+    "sound_description": "/ʊ/ as in book",
+    "notes": null
+  },
+  {
+    "number": 29,
+    "filename": "29 ee.MP3",
+    "source_image": "mouth-lab-04-steady-vowels-25-32.png",
+    "image_slot": 29,
+    "label_on_image": "ee",
+    "sound_description": "/iː/ as in bee",
+    "notes": null
+  },
+  {
+    "number": 30,
+    "filename": "30 ar.MP3",
+    "source_image": "mouth-lab-04-steady-vowels-25-32.png",
+    "image_slot": 30,
+    "label_on_image": "ar",
+    "sound_description": "/ɑː/ as in car",
+    "notes": null
+  },
+  {
+    "number": 31,
+    "filename": "31 l.MP3",
+    "source_image": "mouth-lab-04-steady-vowels-25-32.png",
+    "image_slot": "EMPTY",
+    "label_on_image": "SLOT_31_EMPTY",
+    "sound_description": "/l/ as in lip",
+    "notes": "Slot 31 was empty in the original image. Filled with 'l' to complete the set."
+  },
+  {
+    "number": 32,
+    "filename": "32 j.MP3",
+    "source_image": "mouth-lab-04-steady-vowels-25-32.png",
+    "image_slot": "EMPTY",
+    "label_on_image": "SLOT_32_EMPTY",
+    "sound_description": "/dʒ/ as in jump",
+    "notes": "Slot 32 was empty in the original image. Filled with 'j' to complete the set."
+  },
+  {
+    "number": 33,
+    "filename": "33 or.MP3",
+    "source_image": "mouth-lab-05-vowels-33-40.png",
+    "image_slot": 33,
+    "label_on_image": "or",
+    "sound_description": "/ɔː/ as in for",
+    "notes": null
+  },
+  {
+    "number": 34,
+    "filename": "34 ur.MP3",
+    "source_image": "mouth-lab-05-vowels-33-40.png",
+    "image_slot": 34,
+    "label_on_image": "ur",
+    "sound_description": "/ɜː/ as in her / burn",
+    "notes": null
+  },
+  {
+    "number": 35,
+    "filename": "35 oo - moon.MP3",
+    "source_image": "mouth-lab-05-vowels-33-40.png",
+    "image_slot": 35,
+    "label_on_image": "oo - moon",
+    "sound_description": "/uː/ as in moon",
+    "notes": null
+  },
+  {
+    "number": 36,
+    "filename": "36 uh - about.MP3",
+    "source_image": "mouth-lab-05-vowels-33-40.png",
+    "image_slot": 36,
+    "label_on_image": "uh - about",
+    "sound_description": "/ə/ as in about (schwa)",
+    "notes": null
+  },
+  {
+    "number": 37,
+    "filename": "37 ai.MP3",
+    "source_image": "mouth-lab-05-vowels-33-40.png",
+    "image_slot": 37,
+    "label_on_image": "ai",
+    "sound_description": "/eɪ/ as in rain",
+    "notes": null
+  },
+  {
+    "number": 38,
+    "filename": "38 igh.MP3",
+    "source_image": "mouth-lab-05-vowels-33-40.png",
+    "image_slot": 38,
+    "label_on_image": "igh",
+    "sound_description": "/aɪ/ as in light",
+    "notes": null
+  },
+  {
+    "number": 39,
+    "filename": "39 oa.MP3",
+    "source_image": "mouth-lab-05-vowels-33-40.png",
+    "image_slot": 39,
+    "label_on_image": "oa",
+    "sound_description": "/əʊ/ as in boat",
+    "notes": null
+  },
+  {
+    "number": 40,
+    "filename": "40 ow.MP3",
+    "source_image": "mouth-lab-05-vowels-33-40.png",
+    "image_slot": 40,
+    "label_on_image": "ow",
+    "sound_description": "/aʊ/ as in cow",
+    "notes": null
+  },
+  {
+    "number": 41,
+    "filename": "41 oi.MP3",
+    "source_image": "mouth-lab-06-moving-vowels-41-44.png",
+    "image_slot": 41,
+    "label_on_image": "oi",
+    "sound_description": "/ɔɪ/ as in boy",
+    "notes": null
+  },
+  {
+    "number": 42,
+    "filename": "42 ear.MP3",
+    "source_image": "mouth-lab-06-moving-vowels-41-44.png",
+    "image_slot": 42,
+    "label_on_image": "ear",
+    "sound_description": "/ɪə/ as in ear",
+    "notes": null
+  },
+  {
+    "number": 43,
+    "filename": "43 air.MP3",
+    "source_image": "mouth-lab-06-moving-vowels-41-44.png",
+    "image_slot": 43,
+    "label_on_image": "air",
+    "sound_description": "/eə/ as in air",
+    "notes": null
+  },
+  {
+    "number": 44,
+    "filename": "44 ure.MP3",
+    "source_image": "mouth-lab-06-moving-vowels-41-44.png",
+    "image_slot": 44,
+    "label_on_image": "ure",
+    "sound_description": "/ʊə/ as in sure",
+    "notes": null
+  },
+  {
+    "number": 45,
+    "filename": "45 kw.MP3",
+    "source_image": "EXTRA_NOT_IN_MOUTH_LAB",
+    "image_slot": "N/A",
+    "label_on_image": "N/A",
+    "sound_description": "/kw/ as in queen (qu)",
+    "notes": "Not present in Mouth Lab images. Added to complete the Jolly Phonics 42-sound set."
+  },
+  {
+    "number": 46,
+    "filename": "46 x.MP3",
+    "source_image": "EXTRA_NOT_IN_MOUTH_LAB",
+    "image_slot": "N/A",
+    "label_on_image": "N/A",
+    "sound_description": "/ks/ as in fox",
+    "notes": "Not present in Mouth Lab images. Added to complete the Jolly Phonics 42-sound set."
+  },
+  {
+    "number": 47,
+    "filename": "47 schwa - ar.MP3",
+    "source_image": "EXTRA_NOT_IN_MOUTH_LAB",
+    "image_slot": "N/A",
+    "label_on_image": "N/A",
+    "sound_description": "/ə/ + /r/ (schwa R variant)",
+    "notes": "Bonus extension file – not part of core 42."
+  },
+  {
+    "number": 48,
+    "filename": "48 schwa i.MP3",
+    "source_image": "EXTRA_NOT_IN_MOUTH_LAB",
+    "image_slot": "N/A",
+    "label_on_image": "N/A",
+    "sound_description": "Unstressed /ɪ/ or schwa variant",
+    "notes": "Bonus extension file – not part of core 42."
+  },
+  {
+    "number": 49,
+    "filename": "49 schwa - u.MP3",
+    "source_image": "EXTRA_NOT_IN_MOUTH_LAB",
+    "image_slot": "N/A",
+    "label_on_image": "N/A",
+    "sound_description": "/ə/ or /ʊ/ (unstressed u)",
+    "notes": "Bonus extension file – not part of core 42."
+  },
+  {
+    "number": 50,
+    "filename": "50 schwa - ur.MP3",
+    "source_image": "EXTRA_NOT_IN_MOUTH_LAB",
+    "image_slot": "N/A",
+    "label_on_image": "N/A",
+    "sound_description": "/ɜː/ schwa R variant",
+    "notes": "Bonus extension file – not part of core 42."
+  }
+]
